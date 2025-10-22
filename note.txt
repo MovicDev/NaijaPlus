@@ -1,0 +1,10 @@
+MVC: Models, Views, Controllers
+Models: Are what we use to interact with tables (create, update, read or delete)
+(Migrations - table schema or structure)
+Views: They are fronted Pages
+Controllers: Due with the Logic of database with what is coming in(control the logic of the application / functions)
+Different method to display information form login to view
+. --------------------
+To create controller :php artisan: make controller (the name of the controller you want to create)
+@yeild is use to position where your content to be one the screen passing it with (@yeild('namig;))
+@section is like a main div where you put each content when is connect using @yeild
